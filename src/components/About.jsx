@@ -2,6 +2,7 @@
 import { motion } from "framer-motion";
 import { GraduationCap, Code2, MapPin } from "lucide-react";
 import "../styles/About.css";
+import profile from "../assets/profile.jpg";
 
 function About() {
   return (
@@ -45,6 +46,23 @@ function About() {
           </div>
         </motion.div>
 
+        {/* Profile Photo */}
+        <motion.div
+          className="about-image-container"
+          initial={{ opacity: 0, scale: 0.8 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+        >
+          <div className="about-image-glow">
+            <img
+              src={profile}
+              alt="Sinchana R - Java Full Stack Developer"
+              className="about-profile-image"
+            />
+          </div>
+        </motion.div>
+
         <motion.div
           className="about-details"
           initial={{ opacity: 0, x: 40 }}
@@ -58,7 +76,9 @@ function About() {
               <h4>Education</h4>
               <p>B.E. Computer Science and Engineering</p>
               <span>2022 – 2026 · CGPA: 8.81</span>
-              <span>Govt. Sri Krishnarajendra Silver Jubilee Technological Institute</span>
+              <span>
+                Govt. Sri Krishnarajendra Silver Jubilee Technological Institute
+              </span>
             </div>
           </div>
 
@@ -67,7 +87,7 @@ function About() {
             <div>
               <h4>Training</h4>
               <p>Java Full Stack Development</p>
-              <span>Dhee Coding Lab · Jan 2026 – Present</span>
+              <span>Dhee Coding Lab</span>
             </div>
           </div>
         </motion.div>

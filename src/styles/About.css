@@ -184,3 +184,36 @@
     overflow-wrap: anywhere;
   }
 }
+
+
+.about-image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-image-glow {
+  width: 280px;
+  height: 280px;
+  padding: 5px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #a855f7, #6366f1, #c084fc);
+  box-shadow: 0 0 35px rgba(168, 85, 247, 0.35);
+  overflow: hidden;
+}
+
+.about-profile-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .about-image-glow {
+    width: 220px;
+    height: 220px;
+  }
+}
